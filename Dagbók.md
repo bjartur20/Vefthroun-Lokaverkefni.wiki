@@ -5,3 +5,4 @@ Farið yfir verkefnalýsinguna með kennaranum og hópar ákveðnir. Einnig voru
 # **26/04/2018**
 
 Mætti klukkan 15:30 og byrjaði að vinna í vefsíðunni. Markmið dagsins er að klára uppsetningu og mögulega byrja á að skrifa inn content (texta) fyrir vefsíðuna.
+Header kláraður og myndbönd bætt við vefsíðuna.
